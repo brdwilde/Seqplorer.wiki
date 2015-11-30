@@ -8,9 +8,9 @@ Welcome to the Seqplorer manual. Here provide some explanation and screenshots o
 ***
 
 ### How do I...?
-Add samples and data tot the system
-Create views
-Perform variant filtering
-Compare samples
+* Add samples and data tot the system
+* Create views
+* Perform variant filtering
+* Compare samples
 
 
